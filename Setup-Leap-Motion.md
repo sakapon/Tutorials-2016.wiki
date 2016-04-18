@@ -19,4 +19,5 @@ copy "$(ProjectDir)..\..\..\Lib\Leap 2.3.1\LeapCSharp.dll" "$(TargetDir)"
 
 1. NuGet パッケージ マネージャーで ReactiveProperty をインストールします。
 
+#### 参照
 [Leap Motion のセットアップ](http://sakapon.wordpress.com/2014/09/30/leapmotion-setup/)

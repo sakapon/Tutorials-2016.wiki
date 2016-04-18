@@ -10,5 +10,6 @@
 - Leap Motion SDK 2.3.1
 
 ### 参照
-- [Leap Motion C# SDK Documentation](https://developer.leapmotion.com/documentation/csharp/index.html)
 - [MVVMをリアクティブプログラミングで快適にReactivePropertyオーバービュー](http://blog.okazuki.jp/entry/2015/12/05/221154)
+- [Kinect for Windows SDK 2.0](https://msdn.microsoft.com/en-us/library/dn799271.aspx)
+- [Leap Motion C# SDK Documentation](https://developer.leapmotion.com/documentation/csharp/index.html)

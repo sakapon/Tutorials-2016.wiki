@@ -13,7 +13,7 @@ XAML の編集には Blend を使います。
 1. Visual Studio で新しいプロジェクトを作成します。  
 [WPF アプリケーション] を選択します。
 
-1. NuGet パッケージ マネージャーで ReactiveProperty をインストールします。
+1. NuGet パッケージ マネージャーで [ReactiveProperty](https://www.nuget.org/packages/ReactiveProperty/) をインストールします。
 
 1. Model となる [Body.cs](https://github.com/sakapon/Tutorials-2016/blob/master/XAML/Bmi/BmiWpf2/Body.cs) を実装します。
 

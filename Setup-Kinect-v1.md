@@ -8,5 +8,7 @@
 
 1. プロジェクトの参照に Microsoft.Kinect.dll 1.8 を追加します。
 
+![Kinect1-Reference](https://github.com/sakapon/Tutorials-2016/blob/setup/Images/Setup/Kinect1-Reference.png)
+
 #### 参照
 [Kinect for Windows SDK のセットアップ](https://sakapon.wordpress.com/2013/11/12/kinect-sdk-setup/)

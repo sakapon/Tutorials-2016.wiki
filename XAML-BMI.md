@@ -1,7 +1,7 @@
 ### プロジェクト構成
-- BmiWpf1
+- [BmiWpf1](https://github.com/sakapon/Tutorials-2016/tree/master/XAML/Bmi/BmiWpf1)
  - MV パターン
-- BmiWpf2
+- [BmiWpf2](https://github.com/sakapon/Tutorials-2016/tree/master/XAML/Bmi/BmiWpf2)
  - MVVM パターン
 
 ### 実装手順

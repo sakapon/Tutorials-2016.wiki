@@ -7,7 +7,7 @@ BMI (Body Mass Index) を計算するためのツールを作成します。
  - MVVM パターン
 
 ### 実装手順
-以下の実装手順では、MVVM パターンの場合 (BmiWpf2) のみ記述します。  
+MVVM パターンの場合 (BmiWpf2) のみ記述します。  
 XAML の編集には Blend を使います。
 
 1. Visual Studio で新しいプロジェクトを作成します。  

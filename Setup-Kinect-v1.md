@@ -1,0 +1,18 @@
+.NET で Leap Motion Controller を利用するには、  
+3 つの DLL (Leap.dll、LeapCSharp.dll、LeapCSharp.NET4.0.dll) が必要です。  
+あらかじめこれらのパスを確認しておきます。
+
+### セットアップ手順
+1. Visual Studio で新しいプロジェクトを作成します。  
+[WPF アプリケーション] を選択します。
+
+1. NuGet パッケージ マネージャーで ReactiveProperty をインストールします。
+
+1. プロジェクトの参照に LeapCSharp.NET4.0.dll を追加します。
+
+1. プロジェクトのプロパティを開いて、  
+[ビルド イベント] - [ビルド後イベントのコマンド ライン] に次のコマンドを設定します。  
+これで、ビルド時に DLL が bin にコピーされるようになります。
+
+#### 参照
+[Leap Motion のセットアップ](http://sakapon.wordpress.com/2014/09/30/leapmotion-setup/)

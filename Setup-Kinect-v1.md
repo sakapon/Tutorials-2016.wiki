@@ -1,6 +1,4 @@
-.NET で Leap Motion Controller を利用するには、  
-3 つの DLL (Leap.dll、LeapCSharp.dll、LeapCSharp.NET4.0.dll) が必要です。  
-あらかじめこれらのパスを確認しておきます。
+プロジェクトの参照に Microsoft.Kinect.dll を追加する方法として、バージョンを指定せずに環境変数を指定するというのもありますが、v1.8 は、v1 系の最終版のため、バージョンを指定する方法で問題ないでしょう。
 
 ### セットアップ手順
 1. Visual Studio で新しいプロジェクトを作成します。  
@@ -8,11 +6,7 @@
 
 1. NuGet パッケージ マネージャーで ReactiveProperty をインストールします。
 
-1. プロジェクトの参照に LeapCSharp.NET4.0.dll を追加します。
-
-1. プロジェクトのプロパティを開いて、  
-[ビルド イベント] - [ビルド後イベントのコマンド ライン] に次のコマンドを設定します。  
-これで、ビルド時に DLL が bin にコピーされるようになります。
+1. プロジェクトの参照に Microsoft.Kinect.dll 1.8 を追加します。
 
 #### 参照
-[Leap Motion のセットアップ](http://sakapon.wordpress.com/2014/09/30/leapmotion-setup/)
+[Kinect for Windows SDK のセットアップ](https://sakapon.wordpress.com/2013/11/12/kinect-sdk-setup/)

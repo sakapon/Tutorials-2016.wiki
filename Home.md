@@ -1,7 +1,9 @@
 ## Tutorials 2016
 
-### 準備
-- [Preparation](wiki/Preparation)
+### プロジェクトの準備
+- [Kinect v1](wiki/Setup-Kinect-v1)
+- [Kinect v2](wiki/Setup-Kinect-v2)
+- [Leap Motion](wiki/Setup-Leap-Motion)
 
 ### チュートリアル
 - [KinectTutorial01](wiki/KinectTutorial01)

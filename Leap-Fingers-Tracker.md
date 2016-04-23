@@ -3,11 +3,11 @@
 ### 実装手順
 1. [プロジェクトを準備します](Setup-Leap-Motion)。
 
-1. [FrameListener.cs](https://github.com/sakapon/Tutorials-2014/blob/master/LeapTutorial02/FingersTracker/FrameListener.cs) を追加して実装します。  
-  FrameListener クラスは、コールバック方式を実現するための Listener の実装です。
+1. [LeapManager.cs](https://github.com/sakapon/Tutorials-2016/blob/master/Leap-v2/LeapTutorials/FingersTracker/LeapManager.cs) を追加します。  
+LeapManager クラスにより、各フレームを IObservable<Frame> から受け取ることができます。
 
-1. [AppModel.cs](https://github.com/sakapon/Tutorials-2014/blob/master/LeapTutorial02/FingersTracker/AppModel.cs) を追加して実装します。  
-  指先の座標を追跡します。
+1. [AppModel.cs](https://github.com/sakapon/Tutorials-2016/blob/master/Leap-v2/LeapTutorials/FingersTracker/AppModel.cs) を追加して実装します。  
+指先の座標を追跡します。
 
-1. [MainWindow.xaml](https://github.com/sakapon/Tutorials-2014/blob/master/LeapTutorial02/FingersTracker/MainWindow.xaml) を実装します。  
-  指先の座標を表示するには、ItemsControl コントロールを利用します。
+1. [MainWindow.xaml](https://github.com/sakapon/Tutorials-2016/blob/master/Leap-v2/LeapTutorials/FingersTracker/MainWindow.xaml) を実装します。  
+指先の座標を表示するには、ItemsControl コントロールを利用します。

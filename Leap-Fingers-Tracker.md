@@ -4,7 +4,7 @@
 1. [プロジェクトを準備します](Setup-Leap-Motion)。
 
 1. [LeapManager.cs](https://github.com/sakapon/Tutorials-2016/blob/master/Leap-v2/LeapTutorials/FingersTracker/LeapManager.cs) を追加します。  
-LeapManager クラスにより、各フレームを IObservable<Frame> から受け取ることができます。
+LeapManager クラスにより、各フレームを IObservable\<Frame\> として受け取ることができます。
 
 1. [AppModel.cs](https://github.com/sakapon/Tutorials-2016/blob/master/Leap-v2/LeapTutorials/FingersTracker/AppModel.cs) を追加して実装します。  
 指先の座標を追跡します。

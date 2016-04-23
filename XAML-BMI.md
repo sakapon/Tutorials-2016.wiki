@@ -1,4 +1,4 @@
-BMI (Body Mass Index) を計算するためのツールを作成します。
+BMI (Body Mass Index) を計算するためのツールです。
 
 ### プロジェクト構成
 - [BmiWpf1](https://github.com/sakapon/Tutorials-2016/tree/master/XAML/Bmi/BmiWpf1)

@@ -1,4 +1,4 @@
-## Tutorials 2016
+# Tutorials 2016
 
 ### プロジェクトの準備
 - [Kinect v1](wiki/Setup-Kinect-v1)
@@ -6,10 +6,8 @@
 - [Leap Motion](wiki/Setup-Leap-Motion)
 
 ### チュートリアル
-- [KinectTutorial01](wiki/KinectTutorial01)
-- [KinectTutorial02](wiki/KinectTutorial02)
-- [LeapTutorial01](wiki/LeapTutorial01)
-- [LeapTutorial02](wiki/LeapTutorial02)
+#### Leap Motion
+- [Fingers Tracker](wiki/Leap-Fingers-Tracker)
 
 ### バージョン情報
 - Visual Studio 2015

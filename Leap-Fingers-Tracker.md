@@ -1,7 +1,7 @@
 指先の位置を追跡して表示します。
 
 ### 実装手順
-1. [プロジェクトを準備します](wiki/Setup-Leap-Motion)。
+1. [プロジェクトを準備します](Setup-Leap-Motion)。
 
 1. [FrameListener.cs](https://github.com/sakapon/Tutorials-2014/blob/master/LeapTutorial02/FingersTracker/FrameListener.cs) を追加して実装します。  
   FrameListener クラスは、コールバック方式を実現するための Listener の実装です。

@@ -13,6 +13,6 @@
 画面上の変化量を実装します。
 
 1. [MainWindow.xaml](https://github.com/sakapon/Tutorials-2016/blob/master/Leap-v2/LeapTutorials/ImagePinchLeap/MainWindow.xaml) を実装します。  
-RenderTransform を利用して画像を変化させます。
+RenderTransform プロパティを利用して画像を変化させます。
 
 ![Image Pinch](https://github.com/sakapon/Tutorials-2016/blob/master/Images/Leap-v2/ImagePinchLeap.gif)

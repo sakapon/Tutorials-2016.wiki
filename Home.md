@@ -6,6 +6,9 @@
 - [Leap Motion](wiki/Setup-Leap-Motion)
 
 ### チュートリアル
+#### XAML
+- [BMI](wiki/XAML-BMI)
+
 #### Leap Motion
 - [Fingers Tracker](wiki/Leap-Fingers-Tracker)
 - [Image Pinch](wiki/Leap-Image-Pinch)

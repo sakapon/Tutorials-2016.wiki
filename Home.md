@@ -8,6 +8,7 @@
 ### チュートリアル
 #### Leap Motion
 - [Fingers Tracker](wiki/Leap-Fingers-Tracker)
+- [Image Pinch](wiki/Leap-Image-Pinch)
 
 ### バージョン情報
 - Visual Studio 2015

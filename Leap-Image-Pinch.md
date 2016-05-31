@@ -11,3 +11,5 @@ LeapManager クラスにより、各フレームを IObservable\<Frame\> とし�
 
 1. [MainWindow.xaml](https://github.com/sakapon/Tutorials-2016/blob/master/Leap-v2/LeapTutorials/ImagePinchLeap/MainWindow.xaml) を実装します。  
 指先の座標を表示するには、ItemsControl コントロールを利用します。
+
+![Image Pinch](https://github.com/sakapon/Tutorials-2016/blob/master/Images/Leap-v2/ImagePinchLeap.gif)

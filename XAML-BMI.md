@@ -1,5 +1,5 @@
 BMI (Body Mass Index) を計算するためのツールです。  
-MVVM パターンを学習するためのチュートリアルです。
+データ バインディングおよび MVVM パターンを学習するためのチュートリアルです。
 
 ### プロジェクト構成
 - [BmiWpf1](https://github.com/sakapon/Tutorials-2016/tree/master/XAML/Bmi/BmiWpf1)

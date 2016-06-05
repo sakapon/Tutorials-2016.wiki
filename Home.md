@@ -3,7 +3,7 @@
 ### プロジェクトの準備
 - [Kinect v1](wiki/Setup-Kinect-v1)
 - [Kinect v2](wiki/Setup-Kinect-v2)
-- [Leap Motion](wiki/Setup-Leap-Motion)
+- [Leap Motion](wiki/Setup-Leap-Motion-(Auto))
 
 ### チュートリアル
 #### XAML

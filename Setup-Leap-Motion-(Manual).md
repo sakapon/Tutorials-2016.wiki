@@ -7,8 +7,11 @@ v1 と v2 では手順は変わりません。
 [WPF アプリケーション] を選択します。
 
 1. NuGet パッケージ マネージャーで [ReactiveProperty](https://www.nuget.org/packages/ReactiveProperty/) をインストールします。
+
 1. プロジェクトの参照に LeapCSharp.NET4.0.dll を追加します。
+
 1. プロジェクトを右クリックして [追加] – [既存の項目] を選択し、Leap.dll および LeapCSharp.dll をリンクとして追加します。
+
 1. Leap.dll および LeapCSharp.dll のプロパティで、[出力ディレクトリにコピー] を [新しい場合はコピーする] に設定します。
 
 ### セットアップ手順 (方法 2)
@@ -16,6 +19,7 @@ v1 と v2 では手順は変わりません。
 [WPF アプリケーション] を選択します。
 
 1. NuGet パッケージ マネージャーで [ReactiveProperty](https://www.nuget.org/packages/ReactiveProperty/) をインストールします。
+
 1. プロジェクトの参照に LeapCSharp.NET4.0.dll を追加します。
 
 1. プロジェクトのプロパティを開いて、  

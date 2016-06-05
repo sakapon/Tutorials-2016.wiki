@@ -1,4 +1,5 @@
-.NET で Leap Motion Controller を利用するには、Leap Motion SDK に含まれる 3 つの DLL (Leap.dll、LeapCSharp.dll、LeapCSharp.NET4.0.dll) が必要です。あらかじめこれらのパスを確認しておきます。  
+.NET で Leap Motion Controller を利用するには、Leap Motion SDK に含まれる 3 つの DLL (Leap.dll、LeapCSharp.dll、LeapCSharp.NET4.0.dll) が必要です。  
+あらかじめこれらのパスを確認しておきます。  
 なお、v1 と v2 では手順は変わりません。
 
 ### セットアップ手順 (方法 1)

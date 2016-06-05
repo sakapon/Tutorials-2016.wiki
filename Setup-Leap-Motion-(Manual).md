@@ -6,7 +6,7 @@
 1. Visual Studio で新しいプロジェクトを作成します。  
 [WPF アプリケーション] を選択します。
 
-1. NuGet パッケージ マネージャーで ReactiveProperty をインストールします。
+1. NuGet パッケージ マネージャーで [ReactiveProperty](https://www.nuget.org/packages/ReactiveProperty/) をインストールします。
 
 1. プロジェクトの参照に LeapCSharp.NET4.0.dll を追加します。
 

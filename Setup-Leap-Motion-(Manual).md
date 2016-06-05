@@ -20,5 +20,5 @@ copy "$(ProjectDir)..\..\..\Lib\Leap 2.3.1\LeapCSharp.dll" "$(TargetDir)"
 ```
 
 #### 参照
-[Leap Motion のセットアップ](https://sakapon.wordpress.com/2014/09/30/leapmotion-setup/)
-[Leap Motion v2 のセットアップ](https://sakapon.wordpress.com/2016/04/19/leapmotion-v2-setup/)
+- [Leap Motion のセットアップ](https://sakapon.wordpress.com/2014/09/30/leapmotion-setup/)
+- [Leap Motion v2 のセットアップ](https://sakapon.wordpress.com/2016/04/19/leapmotion-v2-setup/)

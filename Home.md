@@ -1,5 +1,7 @@
 # Tutorials 2016
 
+MVVM パターンとリアクティブ プログラミングを適用した、クライアント アプリケーション開発のチュートリアルです。
+
 ### プロジェクトの準備
 - [Kinect v1](wiki/Setup-Kinect-v1)
 - [Kinect v2](wiki/Setup-Kinect-v2)

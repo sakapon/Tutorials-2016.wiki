@@ -4,7 +4,7 @@
 1. Visual Studio で新しいプロジェクトを作成します。  
 [WPF アプリケーション] を選択します。
 
-1. NuGet パッケージ マネージャーで [Monsoon.Setup.Leap2](https://www.nuget.org/packages/Monsoon.Setup.Leap2/) をインストールします。
+1. NuGet パッケージ マネージャーで [Monsoon.Reactive.Leap2](https://www.nuget.org/packages/Monsoon.Reactive.Leap2/) をインストールします。
 
 1. [AppModel.cs](https://github.com/sakapon/Tutorials-2016/blob/master/Leap-v2/LeapTutorials/ImagePinchLeap/AppModel.cs) を追加して実装します。  
 指でつまんでいる間はドラッグします。

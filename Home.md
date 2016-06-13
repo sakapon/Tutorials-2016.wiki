@@ -13,6 +13,7 @@ MVVM パターンとリアクティブ プログラミングを適用した、�
 
 #### Leap Motion
 - [Fingers Tracker](wiki/Leap-Fingers-Tracker)
+- [Air Canvas](wiki/Leap-Air-Canvas)
 - [Image Pinch](wiki/Leap-Image-Pinch)
 
 ### バージョン情報

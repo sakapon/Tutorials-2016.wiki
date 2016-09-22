@@ -10,6 +10,7 @@ MVVM パターンとリアクティブ プログラミングを適用した、�
 ### チュートリアル
 #### XAML
 - [BMI](wiki/XAML-BMI)
+- [Sort Viewer](wiki/XAML-Sort-Viewer)
 
 #### Leap Motion
 - [Fingers Tracker](wiki/Leap-Fingers-Tracker)

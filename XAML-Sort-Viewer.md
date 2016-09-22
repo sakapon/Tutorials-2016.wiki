@@ -11,7 +11,8 @@
 
 1. Model となる [AppModel.cs](https://github.com/sakapon/Tutorials-2016/blob/master/XAML/Sort/SortViewerWpf/AppModel.cs) を実装します。
 
-1. ViewModel となる [MainViewModel.cs](https://github.com/sakapon/Tutorials-2016/blob/master/XAML/Sort/SortViewerWpf/MainViewModel.cs) を実装します。
+1. ViewModel となる [MainViewModel.cs](https://github.com/sakapon/Tutorials-2016/blob/master/XAML/Sort/SortViewerWpf/MainViewModel.cs) を実装します。  
+ソートをバックグラウンド スレッドで実行し、その経過を定期的に UI に反映させます。
 
 1. View となる [MainWindow.xaml](https://github.com/sakapon/Tutorials-2016/blob/master/XAML/Sort/SortViewerWpf/MainWindow.xaml) を実装します。  
 最初に、Window.DataContext に MainViewModel のインスタンスを設定します。これによりデータ バインディングができるようになります。

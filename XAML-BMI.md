@@ -21,6 +21,6 @@ XAML の編集には Blend を使います。
 1. ViewModel となる [MainViewModel.cs](https://github.com/sakapon/Tutorials-2016/blob/master/XAML/Bmi/BmiWpf2/MainViewModel.cs) を実装します。
 
 1. View となる [MainWindow.xaml](https://github.com/sakapon/Tutorials-2016/blob/master/XAML/Bmi/BmiWpf2/MainWindow.xaml) を実装します。  
-最初に、Window.DataContext に MainViewModel のインスタンスを設定します。これによりデータ バインディングができるようになります。
+最初に、`Window.DataContext` に MainViewModel のインスタンスを設定します。これによりデータ バインディングができるようになります。
 
 ![BMI](https://github.com/sakapon/Tutorials-2016/blob/master/Images/XAML/BmiWpf.gif)

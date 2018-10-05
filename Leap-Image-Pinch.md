@@ -12,6 +12,8 @@
 1. [MainViewModel.cs](https://github.com/sakapon/Tutorials-2016/blob/master/Leap-v2/LeapTutorials/ImagePinchLeap/MainViewModel.cs) を追加して実装します。  
 画面上の変化量を実装します。
 
+1. 画像ファイルをプロジェクトに追加します。
+
 1. [MainWindow.xaml](https://github.com/sakapon/Tutorials-2016/blob/master/Leap-v2/LeapTutorials/ImagePinchLeap/MainWindow.xaml) を実装します。  
 RenderTransform プロパティを利用して画像を変化させます。
 
